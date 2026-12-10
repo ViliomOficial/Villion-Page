@@ -12,6 +12,7 @@ Site institucional da **Villion**, empresa que desenvolve aplicações web sob m
 - **Serviços:** automação de processos, aplicações web sob medida, integrações e APIs, e painéis de dados.
 - **O que dá pra automatizar:** comparação entre como a tarefa é feita hoje e como fica automatizada.
 - **Como trabalhamos:** as quatro etapas do processo (diagnóstico, protótipo, construção e acompanhamento) e as tecnologias usadas.
+- **Projetos:** apresentação do Razão, sistema para escritórios contábeis, com acesso ao aplicativo hospedado no Render.
 - **Contato:** botão para conversar pelo WhatsApp, com o número e o e-mail escritos logo abaixo.
 
 ### Recursos
